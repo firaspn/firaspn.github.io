@@ -1,0 +1,8 @@
+# Social and contact links shown on the about page and the contact page.
+# Displayed in the order they are defined here.
+# Docs: https://github.com/george-gca/jekyll-socials
+email: your.email@example.com # TODO: your public email address
+github_username: firaspn
+linkedin_username: YOUR-LINKEDIN-HANDLE # TODO: the part after linkedin.com/in/
+x_username: YOUR-X-HANDLE # TODO: your X handle without the @
+rss_icon: true
