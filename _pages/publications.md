@@ -4,7 +4,7 @@ permalink: /publications/
 title: publications
 description: Papers, code and technical write-ups.
 nav: true
-nav_order: 1
+nav_order: 2
 ---
 
 <!-- _pages/publications.md -->

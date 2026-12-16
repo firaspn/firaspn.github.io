@@ -7,6 +7,7 @@
 @misc{spanioli2026gatewatch,
   abbr          = {arXiv},
   bibtex_show   = {true},
+  preview       = {gatewatch_teaser.png},
   selected      = {true},
   title         = {GateWatch: Low-Overhead LLM Monitoring with Boolean Circuits},
   author        = {Spanioli, Firas and David, Yaniv},
@@ -19,5 +20,5 @@
   abstract      = {GateWatch is a compact classifier for monitoring LLMs whose decision rule is an explicit Boolean circuit over a handful of binarized sparse autoencoder (SAE) features. Its serving system, GateWatchServe, computes only the selected SAE features and evaluates many monitors in parallel through lookup tables. On Gemma-2-9B across 24 tasks, GateWatch reaches 80.49% mean test accuracy with about 3.8 SAE features and 3.5 logic gates per probe, within 1.17 points of full 16K-feature SAE probes while using 99.98% less probe memory. Inside vLLM, 1,000 concurrent GateWatch classifiers keep 97-98% of baseline throughput.},
   arxiv         = {2611.24619},
   pdf           = {https://arxiv.org/pdf/2611.24619},
-  blog          = {/blog/2026/gatewatch-technical-explanation/}
+  blog          = {/blog/2026/monitor-llms-with-logic-gates/}
 }

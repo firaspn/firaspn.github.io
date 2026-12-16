@@ -1,11 +1,10 @@
 ---
 layout: page
-title: projects
-permalink: /projects/
-description: Ongoing and past research projects.
+title: research
+permalink: /research/
+description: Research projects, ongoing and past.
 nav: true
-nav_order: 2
-display_categories: [research]
+nav_order: 1
 horizontal: false
 ---
 
