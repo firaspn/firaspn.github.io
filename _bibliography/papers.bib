@@ -1,19 +1,23 @@
 ---
 ---
 
-% TODO: fill in the real details for GateWatch. Every value marked PLACEHOLDER
-% must be replaced: authors, venue, year, abstract and links.
 % Supported link fields: pdf, html, code, blog, website, slides, poster, arxiv.
+% TODO: add  code = {https://github.com/...}  once the GateWatch code is public.
 
-@misc{gatewatch,
-  abbr        = {Preprint},
-  bibtex_show = {true},
-  selected    = {true},
-  title       = {GateWatch},
-  author      = {LASTNAME, Firas and PLACEHOLDER, Coauthors},
-  note        = {PLACEHOLDER: venue and year},
-  abstract    = {PLACEHOLDER: paste the GateWatch abstract here.},
-  html        = {https://arxiv.org/abs/PLACEHOLDER},
-  code        = {https://github.com/firaspn/PLACEHOLDER-gatewatch},
-  blog        = {/blog/2026/gatewatch-technical-explanation/}
+@misc{spanioli2026gatewatch,
+  abbr          = {arXiv},
+  bibtex_show   = {true},
+  selected      = {true},
+  title         = {GateWatch: Low-Overhead LLM Monitoring with Boolean Circuits},
+  author        = {Spanioli, Firas and David, Yaniv},
+  year          = {2026},
+  month         = nov,
+  eprint        = {2611.24619},
+  archiveprefix = {arXiv},
+  primaryclass  = {cs.AI},
+  howpublished  = {arXiv preprint arXiv:2611.24619},
+  abstract      = {GateWatch is a compact classifier for monitoring LLMs whose decision rule is an explicit Boolean circuit over a handful of binarized sparse autoencoder (SAE) features. Its serving system, GateWatchServe, computes only the selected SAE features and evaluates many monitors in parallel through lookup tables. On Gemma-2-9B across 24 tasks, GateWatch reaches 80.49% mean test accuracy with about 3.8 SAE features and 3.5 logic gates per probe, within 1.17 points of full 16K-feature SAE probes while using 99.98% less probe memory. Inside vLLM, 1,000 concurrent GateWatch classifiers keep 97-98% of baseline throughput.},
+  arxiv         = {2611.24619},
+  pdf           = {https://arxiv.org/pdf/2611.24619},
+  blog          = {/blog/2026/gatewatch-technical-explanation/}
 }
